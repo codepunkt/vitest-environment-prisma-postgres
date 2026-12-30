@@ -59,7 +59,7 @@
     "@vitest/coverage-v8": "5.1.0",
     "dotenv-cli": "11.1.0",
     "husky": "9.1.7",
-    "prisma": "7.10.1",
+    "prisma": "8.0.1",
     "release-it": "21.1.2",
     "tsup": "9.0.0",
     "typescript": "7.0.2",
@@ -67,7 +67,7 @@
   },
   "peerDependencies": {
     "@prisma/adapter-pg": ">=4 <8",
-    "prisma": ">=4 <8",
+    "prisma": ">=4 <9",
     "vitest": ">=4.1 <6"
   },
   "files": [
